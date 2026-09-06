@@ -1,3 +1,6 @@
+import os
+os.environ['PYGAME_HIDE_SUPPORT_PROMPT'] = '1'
+
 import cv2
 import dlib
 import numpy as np
@@ -9,10 +12,14 @@ from logging.handlers import RotatingFileHandler
 # Logging setup
 logger = logging.getLogger('drowsiness')
 logger.setLevel(logging.INFO)
-handler = RotatingFileHandler('drowsiness.log', maxBytes=1_000_000, backupCount=3, encoding='utf-8')
+file_handler = RotatingFileHandler('drowsiness.log', maxBytes=1_000_000, backupCount=3, encoding='utf-8')
 formatter = logging.Formatter('%(asctime)s %(levelname)s: %(message)s')
-handler.setFormatter(formatter)
-logger.addHandler(handler)
+file_handler.setFormatter(formatter)
+logger.addHandler(file_handler)
+
+stream_handler = logging.StreamHandler()
+stream_handler.setFormatter(formatter)
+logger.addHandler(stream_handler)
 
 # Initialize pygame mixer
 try:

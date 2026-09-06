@@ -1,16 +1,19 @@
-README
----------
-Driver Drowsiness Detection Project
+Driver Drowsiness & Fatigue Detection System
+==================================================
 
-Includes:
-- main.py (full working code)
-- alarm.wav (working PCM alarm)
-- Folder is ready to run
+For the full, detailed, formatted documentation with formulas, diagrams,
+installation steps, and configuration guide, please view README.md.
 
-YOU MUST ADD THIS FILE YOURSELF:
-- shape_predictor_68_face_landmarks.dat
+Quick Summary:
+--------------
+- Application: main.py
+- Alarm Audio: alarm.wav
+- Dependencies: requirements.txt (install via: pip install -r requirements.txt)
+- Dlib Model: shape_predictor_68_face_landmarks.dat
+  Download from: http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
+  or https://github.com/davisking/dlib-models
 
-Download from:
-https://github.com/davisking/dlib-models
-
-Place it in the same folder as main.py before running.
+Run:
+----
+python main.py
+(Press ESC to exit)
