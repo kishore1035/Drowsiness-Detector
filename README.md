@@ -278,10 +278,10 @@ The application includes enterprise-grade logging configured via Python's `loggi
 
 ## 👨‍💻 Author
 
-Developed by **kishore1035**
+Developed by **Kishore P**
 - GitHub: [@kishore1035](https://github.com/kishore1035)
 - Email: [pkishore530@gmail.com](mailto:pkishore530@gmail.com)
-- Project Repository: [Drowsiness-detector](https://github.com/kishore1035/Drowsiness-detector)
+- Project Repository: [Drowsiness-Detector](https://github.com/kishore1035/Drowsiness-Detector)
 
 ---
 
